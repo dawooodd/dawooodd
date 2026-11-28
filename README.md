@@ -57,6 +57,9 @@ Saya membantu organisasi mengubah **data mentah menjadi keputusan bisnis dan keb
 
 ## 💻 Proyek Rekayasa Perangkat Lunak & Edukasi Pendukung
 
+- 💬 **[Remex — Analisis Sentimen & Emosi Bahasa Indonesia (NLP)](https://github.com/dawooodd/remex):** Detektor sentimen, 5 kategori emosi & topik TF-IDF untuk keluh kesah/ulasan berbahasa Indonesia (`Python`, `Scikit-Learn`, `Streamlit`, CI lulus).
+- 🌾 **[Smart Agriculture IoT Sawah Analytics](https://github.com/dawooodd/IoT-sawah):** Analitik data sensor lahan sawah per jam, deteksi anomali *Rolling Z-Score* & panduan irigasi otomatis (`Python`, `Pandas`, `Streamlit`, CI lulus).
+- 🕷️ **[Polite Web Scraping & Data Extraction Toolkit](https://github.com/dawooodd/scraping):** Toolkit pengambilan data web etis (`robots.txt`, *rate-limiting*, *retry backoff*, pembersih harga IDR & CI lulus).
 - 🎨 **[Kangtimpa — Canvas Studio & Image Forensics](https://github.com/dawooodd/Kangtimpa):** Editor grafis HTML5 Canvas multi-layer + deteksi manipulasi gambar (*JPEG ELA & Sobel*) 100% di browser (`React 19`, `TypeScript`).
 - 🐍 **[Belajar Python Ramah Orang Awam](https://github.com/dawooodd/belajar-python):** Kurikulum interaktif dari nol hingga Django REST API, Scikit-Learn, PyTorch, & RAG AI lengkap dengan *automated test suite*.
 - 📚 **[Sistem Informasi Perpustakaan & Digital Reader](https://github.com/dawooodd/Perpustakaan):** Aplikasi web manajemen katalog & pembaca bab buku digital berbasis `Laravel`, `MySQL` (10 tabel relasional), dan `RBAC`.
