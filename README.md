@@ -14,7 +14,7 @@
 
 ---
 
-Saya membantu organisasi mengubah **data mentah menjadi keputusan bisnis dan kebijakan yang mudah dipahami** — mulai dari pengambilan data otomatis (*API & ETL pipeline*), eksperimen statistik (*A/B Testing*), pemodelan *Machine Learning / Deep Learning / Time-Series*, hingga *dashboard* interaktif (*Streamlit, Looker Studio*) dan infografis ramah orang awam.
+Fokus pada pekerjaan data dari hulu ke hilir — mulai dari pengambilan data otomatis (*API & ETL pipeline*), eksperimen statistik (*A/B Testing*), pemodelan *Machine Learning / Deep Learning / Time-Series*, hingga *dashboard* interaktif (*Streamlit, Looker Studio*) dan visualisasi laporan untuk pengambilan keputusan.
 
 > 🎯 **Fokus Karier:** Data Scientist · Data Analyst · BI Analyst · ML Engineer · Data Engineer (terbuka untuk posisi *Full-Time*, *Management Trainee*, maupun kolaborasi proyek data).
 
@@ -22,7 +22,7 @@ Saya membantu organisasi mengubah **data mentah menjadi keputusan bisnis dan keb
 
 ## ⭐ Proyek Unggulan Data Science, Analytics & Data Engineering
 
-| Proyek | Masalah & Dampak Nyata (Bahasa Mudah) | Teknologi Inti | Tautan |
+| Proyek | Fokus & Temuan Utama | Teknologi Inti | Tautan |
 | :--- | :--- | :--- | :--- |
 | **🏪 Analisis 10 Tahun Pasar Tradisional Pasuruan** | Membedah 100% data resmi WebAPI BPS (2013–2025) dengan **Facebook Prophet** (akurasi 98%–99,7%): kerugian dagang **Rp 9,08 Triliun**, pedagang los turun **-32%**, minimarket **412 vs 150 pasar**, **76,5%** pukulan awal COVID-19, & peta **6 kecamatan Zona Merah**. | `Python` `BPS WebAPI` `Prophet` `Asyncio` `Pandera` `CI` | [📂 Repo](https://github.com/dawooodd/analisis-tren-pasartradisional) |
 | **🎓 Deteksi Dini Mahasiswa Putus Kuliah** | Mendeteksi **9 dari 10** calon *dropout* (Akurasi 93%, ROC-AUC 0,972) dari 4.424 data mahasiswa, lengkap dengan penjelasan faktor **SHAP**, audit keadilan bias, & simulasi penyelamatan biaya kuliah hingga **Rp 10,08 Miliar**. | `Python` `Random Forest` `SHAP` `Streamlit` `Looker Studio` | [📂 Repo](https://github.com/dawooodd/Penerapan-Data-Science-2) · [🌐 Live App](https://jaya-institute.streamlit.app) · [📊 Dashboard](https://datastudio.google.com/reporting/08504851-cd41-49b5-a9c0-3376df7ad174) |
@@ -61,7 +61,7 @@ Saya membantu organisasi mengubah **data mentah menjadi keputusan bisnis dan keb
 - 🌾 **[Smart Agriculture IoT Sawah Analytics](https://github.com/dawooodd/IoT-sawah):** Analitik data sensor lahan sawah per jam, deteksi anomali *Rolling Z-Score* & panduan irigasi otomatis (`Python`, `Pandas`, `Streamlit`, CI lulus).
 - 🕷️ **[Polite Web Scraping & Data Extraction Toolkit](https://github.com/dawooodd/scraping):** Toolkit pengambilan data web etis (`robots.txt`, *rate-limiting*, *retry backoff*, pembersih harga IDR & CI lulus).
 - 🎨 **[Kangtimpa — Canvas Studio & Image Forensics](https://github.com/dawooodd/Kangtimpa):** Editor grafis HTML5 Canvas multi-layer + deteksi manipulasi gambar (*JPEG ELA & Sobel*) 100% di browser (`React 19`, `TypeScript`).
-- 🐍 **[Belajar Python Ramah Orang Awam](https://github.com/dawooodd/belajar-python):** Kurikulum interaktif dari nol hingga Django REST API, Scikit-Learn, PyTorch, & RAG AI lengkap dengan *automated test suite*.
+- 🐍 **[Modul Praktik Python & Data Engineering](https://github.com/dawooodd/belajar-python):** Kurikulum latihan terstruktur dari dasar Python hingga Django REST API, Scikit-Learn, PyTorch, & RAG lengkap dengan *automated test suite*.
 - 📚 **[Sistem Informasi Perpustakaan & Digital Reader](https://github.com/dawooodd/Perpustakaan):** Aplikasi web manajemen katalog & pembaca bab buku digital berbasis `Laravel`, `MySQL` (10 tabel relasional), dan `RBAC`.
 - 📱 **[Tokokita — Aplikasi Mobile Inventaris Toko](https://github.com/dawooodd/toko):** Aplikasi mobile lintas platform pengelola katalog & stok barang berbasis `Flutter` dan arsitektur `BLoC`.
 
@@ -69,7 +69,7 @@ Saya membantu organisasi mengubah **data mentah menjadi keputusan bisnis dan keb
 
 <div align="center">
 
-Terbuka untuk diskusi, peluang karier **Data Scientist / Data Analyst / Data Engineer**, maupun kolaborasi proyek data!  
+Terbuka untuk diskusi, peluang karier **Data Scientist / Data Analyst / Data Engineer**, maupun kolaborasi proyek data.  
 📧 `muchammadnasich896@gmail.com` · 💼 [linkedin.com/in/nasich](https://www.linkedin.com/in/nasich) · 🌐 [sich-dev.vercel.app](https://sich-dev.vercel.app)
 
 </div>
