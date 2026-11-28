@@ -5,6 +5,7 @@
 ### **Data Scientist · Data Analyst · Machine Learning & Data Engineer**
 *Lulusan S-1 Teknik Informatika · Universitas Merdeka Pasuruan (IPK 3.50 / 4.00)*
 
+[![Portofolio PDF](https://img.shields.io/badge/Unduh%20Portofolio-PDF%2011%20Hal-DC2626?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://github.com/dawooodd/dawooodd/blob/main/Portofolio_Muchammad_Nasich_2026.pdf)
 [![Portfolio Web](https://img.shields.io/badge/Portfolio-sich--dev.vercel.app-0F766E?style=for-the-badge&logo=vercel&logoColor=white)](https://sich-dev.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Muchammad%20Nasich-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nasich)
 [![Email](https://img.shields.io/badge/Email-muchammadnasich896%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:muchammadnasich896@gmail.com)
