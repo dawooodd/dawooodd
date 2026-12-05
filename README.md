@@ -70,6 +70,6 @@ Fokus pada pekerjaan data dari hulu ke hilir — mulai dari pengambilan data oto
 <div align="center">
 
 Terbuka untuk diskusi, peluang karier **Data Scientist / Data Analyst / Data Engineer**, maupun kolaborasi proyek data.  
-📧 `muchammadnasich896@gmail.com` · 💼 [linkedin.com/in/nasich](https://www.linkedin.com/in/nasich) · 🌐 [sich-dev.vercel.app](https://sich-dev.vercel.app)
+📧 `muchammadnasich896@gmail.com` · 💼 [linkedin.com/in/nasich](https://www.linkedin.com/in/nasich) · 🌐 [sich-dev.site](https://sich-dev.site)
 
 </div>
