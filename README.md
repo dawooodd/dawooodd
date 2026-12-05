@@ -34,7 +34,7 @@ Fokus pada pekerjaan data dari hulu ke hilir — mulai dari pengambilan data oto
 | **🧮 Statistik Inferensial & A/B Testing *From Scratch*** | Membangun Naive Bayes murni (Akurasi 100%), *Welch's T-Test* (bukti kenaikan baca **+13,98%**), serta *Power Analysis* & *Pooled Z-Test* (retensi naik ke **71,9%** dalam 8 hari) tanpa *black-box library*. | `Python` `NumPy` `SciPy` `Pandas` `Matplotlib` | [📂 Repo](https://github.com/dawooodd/matematika-data-science) |
 | **⚙️ Fashion Studio Multi-Sink ETL Pipeline** | Ekstraksi otomatis **50 halaman web** -> pembersihan **867 produk** -> simpan simultan ke **CSV, PostgreSQL & Google Sheets API**, lengkap dengan 11 unit test Pytest (**95% coverage**). | `Python` `BS4` `Pandas` `SQLAlchemy` `PostgreSQL` `Pytest` | [📂 Repo](https://github.com/dawooodd/fundamental-pemrosesan-data) · [📑 Live Sheet](https://docs.google.com/spreadsheets/d/1eO5LYS26HMFhQMzNUtfyRPeSWpXrsloPlvwwdNms5B8/edit?gid=0#gid=0) |
 
-### 🖼️ Sorotan Visual Terbaru: Infografis 10 Tahun Pasar Tradisional Pasuruan (BPS + Facebook Prophet)
+### 🖼️ Sorotan Visual Terbaru: Infografis 10 Tahun Pasar Tradisional Pasuruan (BPS + metode Facebook Prophet)
 
 <p align="center">
   <a href="https://github.com/dawooodd/analisis-tren-pasartradisional">
