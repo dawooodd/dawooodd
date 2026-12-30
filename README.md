@@ -1,6 +1,6 @@
 <!-- Animated Waving Header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1e293b,100:dc2626&height=210&section=header&text=Muchammad%20Nasich&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Web%20Developer%20%E2%80%A2%20Laravel%20%26%20IT%20Systems&descAlignY=60&descSize=17&animation=fadeIn" width="100%" alt="Muchammad Nasich — Full-Stack Web Developer & IT Staff" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1e293b,100:dc2626&height=210&section=header&text=Muchammad%20Nasich&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Web%20Developer%20%7C%20Laravel%20%7C%20IT%20Systems&descAlignY=60&descSize=17&animation=fadeIn" width="100%" alt="Muchammad Nasich — Full-Stack Web Developer and IT Staff" />
 </p>
 
 <!-- Animated Typing Subtitle -->
